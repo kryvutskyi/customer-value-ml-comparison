@@ -1,0 +1,15 @@
+data/raw/*
+data/processed/*
+!data/**/.gitkeep
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store
+.Rhistory
+
+# Local only: caches, personal notes, reference screenshots
+.pytest_cache/
+CLAUDE.md
+Project_read.md
+reference/
+*.pkl
