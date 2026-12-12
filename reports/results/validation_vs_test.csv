@@ -1,0 +1,11 @@
+,,validation,test
+spend: top-10% captured,MA90,0.648,0.5835008906547355
+spend: top-10% captured,Linear,0.649,0.5802912433812311
+spend: top-10% captured,Random forest,0.647,0.5833222709997903
+spend: top-10% captured,XGBoost,0.639,0.5715814396167631
+spend: top-10% captured,Two-step simple (logistic × linear),0.65,0.5806005083181183
+spend: top-10% captured,Two-step strong (XGBoost × forest),0.649,0.5827579720714589
+buy: ROC AUC,Recency,0.761,0.7373795922939068
+buy: ROC AUC,Logistic,0.789,0.7552753165676288
+buy: ROC AUC,Random forest,0.796,0.7587170315742313
+buy: ROC AUC,XGBoost,0.796,0.7611849474155821
